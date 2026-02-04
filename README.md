@@ -7,10 +7,15 @@ A solução desenvolvida é basicamente uma versão simplificada do PicPay.
 ### 🤖 Linguagens e Tecnologias
 
 .Spring Boot
+<br>
 .Spring MVC
+<br>
 .Spring Data JDBC
-.Spring for Apache Kafka
+<br>
+.Spring for Apache Kafkabr
+<br>
 .Docker Compose
+<br>
 .H2
 
 ## Como Executar
