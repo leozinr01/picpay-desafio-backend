@@ -2,24 +2,6 @@
 
 Projeto elaborado nesse vídeo para solucionar esse desafio para uma vaga backend com perfil sênior.  
 A solução desenvolvida é basicamente uma versão simplificada do PicPay.
-
-## Sobre Mim
-    <a href="https://github.com/leozinr01">
-        <img 
-            alt="GitHub" 
-            title="GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/leozinr01?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/leozinr01?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/leozinr01?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
 ---
 
 ### 🤖 Linguagens e Tecnologias
@@ -38,7 +20,6 @@ A solução desenvolvida é basicamente uma versão simplificada do PicPay.
 git clone https://github.com/leozinr01/picpay-desafio-backend.git
 
 Executar o Kafka:
-
 docker-compose up
 
 
