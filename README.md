@@ -1,36 +1,38 @@
 # PicPay Desafio Backend Sênior
 
-Projeto elaborado nesse vídeo para solucionar esse desafio para uma vaga backend com perfil sênior.  
-A solução desenvolvida é basicamente uma versão simplificada do PicPay.
+<h3>Projeto elaborado nesse vídeo para solucionar esse desafio para uma vaga backend com perfil sênior.  
+A solução desenvolvida é basicamente uma versão simplificada do PicPay.</h3>
 ---
 
 ### 🤖 Linguagens e Tecnologias
 
-.Spring Boot
+• Spring Boot
 <br>
-.Spring MVC
+• Spring MVC
 <br>
-.Spring Data JDBC
+• Spring Data JDBC
 <br>
-.Spring for Apache Kafkabr
+• Spring for Apache Kafkabr
 <br>
-.Docker Compose
+• Docker Compose
 <br>
-.H2
+• H2
 
 ## Como Executar
 
-### 1️⃣ Clonar o repositório
+• Clonar o repositório
 ```bash
 git clone https://github.com/leozinr01/picpay-desafio-backend.git
 ```
-Executar o Kafka:
-docker-compose up
-
+• Executar o Kafka:
 ```bash
-Executar a aplicação Spring Boot
-Acessar aplicação em http://localhost:8080.
+docker-compose up
 ```
+
+
+• Executar a aplicação Spring Boot
+• Acessar aplicação em http://localhost:8080.
+
 
 
 ### Arquitetura
