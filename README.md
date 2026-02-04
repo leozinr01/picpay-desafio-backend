@@ -23,13 +23,14 @@ A solução desenvolvida é basicamente uma versão simplificada do PicPay.
 ### 1️⃣ Clonar o repositório
 ```bash
 git clone https://github.com/leozinr01/picpay-desafio-backend.git
-
+```
 Executar o Kafka:
 docker-compose up
 
-
+```bash
 Executar a aplicação Spring Boot
 Acessar aplicação em http://localhost:8080.
+```
 
 
 ### Arquitetura
