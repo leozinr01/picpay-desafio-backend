@@ -1,8 +1,8 @@
 # PicPay Desafio Backend Sênior
 
 Projeto elaborado nesse vídeo para solucionar esse desafio para uma vaga backend com perfil Junior.
-
 A solução desenvolvida é basicamente uma versão simplificada do PicPay.
+
 ---
 
 ### 🤖 Linguagens e Tecnologias
